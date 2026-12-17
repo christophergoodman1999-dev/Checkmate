@@ -89,6 +89,9 @@ export const ForbiddenMonitorHeaderNames = [
 export type ForbiddenMonitorHeaderName = (typeof ForbiddenMonitorHeaderNames)[number];
 
 export const MonitorIntervalOptions = [
+	{ value: 1000, labelKey: "onesconds" },
+	{ value: 5000, labelKey: "fivesconds" },
+	{ value: 10000, labelKey: "Tenseconds" },
 	{ value: 15000, labelKey: "fifteenSeconds" },
 	{ value: 30000, labelKey: "thirtySeconds" },
 	{ value: 60000, labelKey: "oneMinute" },
