@@ -1,6 +1,6 @@
 services:
   checkmate:
-    image: ghcr.io/bluewave-labs/checkmate:latest
+    image: ghcr.io/christophergoodman1999-dev/Checkmate:latest
     pull_policy: always
     restart: always
     ports:
