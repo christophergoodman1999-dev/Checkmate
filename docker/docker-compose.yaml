@@ -1,6 +1,9 @@
 services:
   checkmate:
-    image: ghcr.io/christophergoodman1999-dev/Checkmate:latest
+  build:
+  context: https://github.com/christophergoodman1999-dev/Checkmate.git#develop
+  dockerfile: docker/Dockerfile
+    image: checkmate-custom:latest
     pull_policy: always
     restart: always
     ports:
